@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Viewport tag: makes phones use their real width -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taha Hussain | Software Engineering Portfolio</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a class="logo" href="#home">Taha Hussain</a>
+      <button id="menu-btn" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+      <ul id="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-btn">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="wrap hero">
+      <div>
+        <h1>Hi, I’m Taha Hussain.</h1>
+        <p>A Software Engineering student at UMT, Sialkot Campus.</p>
+        <a class="button" href="#projects">See my projects</a>
+      </div>
+      <!-- Put your photo at images/photo.jpg; it stays hidden until then -->
+      <img src="images/photo.jpeg" alt="Portrait of Taha" onerror="this.hidden=true">
+    </section>
+
+    <section id="about" class="wrap">
+      <h2>About</h2>
+      <p>Hi, I'm Taha, a BS Software Engineering student at the University of Management and Technology, Sialkot Campus. I'm interested in Web Development, Artificial intelligence and I enjoy turning ideas into working software.
+
+My skills include UI/UX Designer, HTML/CSS/Javascript and C++/Python Codind. Recently, I built my own Portfolio Website,  using HTML/CSS?Javascript.
+
+I'm currently working on improving my Coding skills and turning ideas into responsive websites. My goal is to become a Full Stack Software Engineer, and I'm open to Internships / Freelance work / Collaboration. </p>
+     <p>Feel free to get in touch.</p>
+    </section>
+
+    <section id="skills" class="wrap">
+      <h2>Skills</h2>
+      <ul class="chips">
+        <li>HTML/CSS/Javascript</li><li>C++/Pythpn</li><li>MySQL</li><li>UI/UX</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="wrap">
+      <h2>Projects</h2>
+      <div class="grid">
+        <!-- Copy one <article> to add another project -->
+        <article>
+          <h3>Personal Portfolio</h3>
+          <p>A responsive personal portfolio website that showcases my skills, projects and education, with dark mode and a validated contact form.</p>
+          <p><strong>Tools:</strong> HTML/CSS/JavaScript</p>
+          <a href="https://github.com/">View on GitHub</a>
+        </article>
+       
+      </div>
+    </section>
+
+    <section id="education" class="wrap">
+      <h2>Education</h2>
+      <h3>BS Software Engineering</h3>
+      <p>University of Management and Technology, Sialkot Campus</p>
+
+       <h3>Intermediate in Computer Science (ICS)</h3>
+      <p>Nimble Institute of Modern Studies, Daska Campus</p>
+
+       <h3>Metric in Computer Science</h3>
+      <p>Govt High School, Daska Campus</p>
+    </section>
+
+    <section id="contact" class="wrap">
+      <h2>Contact</h2>
+      <p>Email <a href="mailto:tahahussain674@gmail.com">tahahussain674@gmail.com</a>, or find me on
+  <a href="https://github.com/tahahussain46" target="_blank" rel="noopener noreferrer">GitHub</a> and
+  <a href="https://www.linkedin.com/in/taha-hussain-01720a248" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</p>
+      <form id="form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" autocomplete="name">
+        <small id="name-error"></small>
+        <label for="email">Email</label>
+        <input id="email" type="email" autocomplete="email">
+        <small id="email-error"></small>
+        <label for="message">Message</label>
+        <textarea id="message" rows="5"></textarea>
+        <small id="message-error"></small>
+        <button class="button">Open email draft</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="wrap">© <span id="year"></span> tahahussain.tech All rights Reserved.</footer>
+  <script src="script.js"></script>
+</body>
+</html>

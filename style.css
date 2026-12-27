@@ -1,0 +1,54 @@
+/* Colors are variables, so dark mode only has to change them */
+:root { --bg: #ffffff; --text: #14213d; --accent: #a24b08; --soft: #eef1f7; }
+:root[data-theme="dark"] { --bg: #0f172a; --text: #e2e8f0; --accent: #fbbf24; --soft: #1e293b; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { background: var(--bg); color: var(--text); line-height: 1.6;
+  font-family: "Bricolage Grotesque", system-ui, sans-serif; }
+a { color: var(--accent); }
+.wrap { width: min(100% - 2rem, 62rem); margin-inline: auto; }
+section { padding-block: 3rem; border-bottom: 1px solid var(--soft); }
+/* clamp(min, preferred, max): text grows with the screen */
+h1 { font-size: clamp(2.5rem, 9vw, 5rem); line-height: 1.05; font-weight: 800; }
+h2 { font-size: 1.8rem; margin-bottom: 1rem; }
+
+/* ---- Base styles are for phones ---- */
+header { position: sticky; top: 0; background: var(--bg); border-bottom: 1px solid var(--soft); }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; padding-block: .75rem; }
+.logo { font-weight: 800; font-size: 1.4rem; margin-right: auto; text-decoration: none; }
+button, input, textarea { font: inherit; color: var(--text); }
+nav button { background: var(--soft); border: 0; border-radius: .4rem; padding: .4rem .8rem; cursor: pointer; }
+#menu { display: none; order: 1; width: 100%; list-style: none; }
+#menu.open { display: block; }
+#menu a { display: block; padding: .5rem 0; color: var(--text); text-decoration: none; }
+
+.hero { display: flex; flex-direction: column-reverse; gap: 2rem; }
+.hero p { margin-block: 1rem 1.5rem; font-size: 1.2rem; }
+.hero img { width: 12rem; height: 12rem; object-fit: cover; border-radius: 50%; }
+.button { display: inline-block; background: var(--accent); color: var(--bg); border: 0;
+  border-radius: .4rem; padding: .7rem 1.2rem; font-weight: 600; text-decoration: none; cursor: pointer; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; }
+.chips li { background: var(--soft); padding: .4rem 1rem; border-radius: 2rem; }
+/* Fits as many columns as there is room for */
+.grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+article { background: var(--soft); padding: 1.5rem; border-radius: .6rem; }
+form { display: grid; gap: .3rem; max-width: 32rem; margin-top: 1.5rem; }
+input, textarea { width: 100%; padding: .6rem; background: var(--bg);
+  border: 1px solid #7b869c; border-radius: .4rem; }
+small { min-height: 1.4rem; color: var(--accent); }
+footer { padding-block: 2rem; }
+
+/* ---- Tablet and up ---- */
+@media (min-width: 768px) {
+  #menu-btn { display: none; }
+  #menu { display: flex; order: 0; width: auto; gap: 1.25rem; }
+  #menu.open { display: flex; }
+  .hero { flex-direction: row; justify-content: space-between; align-items: center; }
+}
+/* ---- Desktop ---- */
+@media (min-width: 1024px) {
+  section { padding-block: 5rem; }
+  .hero img { width: 18rem; height: 18rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
